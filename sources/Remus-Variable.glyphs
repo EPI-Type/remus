@@ -23,7 +23,7 @@ name = Uppercase;
 },
 {
 automatic = 1;
-code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Aringacute Atilde AE AEacute B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Ddotbelow Dmacronbelow Eth E Eacute Ebreve Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edblgrave Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Ereversed Etilde F G Gacute Gbreve Gcaron Gcircumflex Gdotaccent Gmacron H H_tildecomb Hbar Hbrevebelow Hcircumflex Hdieresis Hdotbelow I IJ Iacute Ibreve Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J J_caroncomb.cap Jacute Jcircumflex K L L_tildecomb Lacute Lcaron Ldot Ldotbelow Ldotbelowmacron Lslash M Mdotbelow N Nacute Ncaron Ndotaccent Ndotbelow Ntilde Eng O Oacute Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oogonek Oslash Oslashacute Otilde OE P Thorn Q R Racute Rcaron Rdblgrave Rdotaccent Rdotbelow Rdotbelowmacron S Sacute Scaron Scedilla Scircumflex Sdotbelow T T_dieresiscomb T_tildecomb Tcaron Tcedilla Tdotbelow Tmacronbelow U U_breveinvertedbelowcomb Uacute Ubreve Ucaron Ucircumflex Udblgrave Udieresis Udieresisacute Udieresiscaron Udieresisgrave Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Zdotbelow S_S a aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexacute acircumflexdotbelow acircumflexgrave acircumflexhookabove acircumflextilde adblgrave adieresis adotbelow agrave ahookabove amacron aogonek aring aringacute atilde ae aeacute b c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dcroat ddotbelow dmacronbelow eth e eacute ebreve ecaron ecircumflex ecircumflexacute ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edblgrave edieresis edotaccent edotbelow egrave ehookabove emacron eogonek ereversed etilde eturned schwa f g gacute gbreve gcaron gcircumflex gdotaccent gmacron h h_tildecomb hbar hcircumflex hdieresis hdotbelow i idotless iacute ibreve icaron icircumflex idblgrave idieresis idieresisacute idotaccent idotbelow igrave ihookabove imacron iogonek itilde ij j jdotless jacute jcaron jcircumflex k l l_tildecomb lacute lcaron ldot ldotbelow ldotbelowmacron lslash m mdotbelow n nacute ncaron ndotaccent ndotbelow ntilde o oacute obreve ocaron ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odblgrave odieresis odotbelow ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron oogonek oslash oslashacute otilde p thorn q r racute rcaron rdblgrave rdotaccent rdotbelow rdotbelowmacron s sacute scaron scedilla scircumflex sdotbelow germandbls t t_tildecomb tcaron tcedilla tdieresis tdotbelow u uacute ubreve ucaron ucircumflex udblgrave udieresis udieresisacute udieresiscaron udieresisgrave udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron uogonek uring utilde v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ydotbelow ygrave yhookabove ytilde z zacute zcaron zdotaccent zdotbelow f_f f_f_i f_f_l f_k fi fl Eogonekacute Iogonekacute orogate Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigmafinal sigma tau upsilon phi chi psi omega thetaSymbol phiSymbol piSymbol rhoSymbol epsilonLunateSymbol zero one two three four five six seven eight nine zero.lf zero.tf one.lf one.tf two.lf two.tf three.lf three.tf four.lf four.tf five.lf five.tf six.lf six.tf seven.lf seven.tf eight.lf eight.tf nine.lf nine.tf fraction space nbspace leftwhitesquarebracket-math rightwhitesquarebracket-math period comma colon semicolon ellipsis exclam exclamdown question questiondown periodcentered bullet asterisk bracketleftwithquill bracketrightwithquill charactertie dblverticalbar invertedundertie numbersign referencemark slash backslash threequartersemdash undertie hyphen hyphen.dup hyphen.prop softhyphen endash endash.case emdash emdash.alt emdash.case hyphendouble hyphentwo nonbreakinghyphen underscore parenleft parenright braceleft braceright bracketleft bracketright angleLeft angleRight quotesinglbase quotedblbase quotedblleft quotedblright quoteleft quoteright guillemetleft guillemetright guilsinglleft guilsinglright at ampersand paragraph.alt published degree bar brokenbar dagger daggerdbl estimated blackLargeCircle blank blankSymbol peso yen Ohminverted asteriskmath commercialMinusSign divisionslash greaterThanOrSlantedEqualTo lessThanOrSlantedEqualTo minusplus plus minus multiply divide equal notequal greater less greaterequal lessequal plusminus logicalnot asciicircum Ohm summation radical percent sphericalangle staroperator upArrow upArrow.ss01 northEastArrow rightArrow rightArrow.ss01.ss01 southEastArrow downArrow downArrow.ss01 southWestArrow leftArrow leftArrow.ss01 northWestArrow largeCircle whiteBullet dieresis.case dotaccent.case grave.case hungarumlaut.case circumflex.case circumflex.cyr circumflex.cyr.case breve.case ring.case macron.alt macron.case macron.case.alt asciitilde.low dieresiscomb dieresiscomb.case dotaccentcomb dotaccentcomb.case gravecomb gravecomb.case acutecomb acutecomb.case acutecomb.ss01.case hungarumlautcomb hungarumlautcomb.case circumflexcomb circumflexcomb.case caroncomb caroncomb.case brevecomb brevecomb.case ringcomb ringcomb.case tildecomb tildecomb.case macroncomb macroncomb.case hookabovecomb hookabovecomb.case dblgravecomb dblgravecomb.case dblgravecomb.ss01 breveinvertedcomb breveinvertedcomb.case dotbelowcomb commaaccentcomb cedillacomb ogonekcomb brevebelowcomb breveinvertedbelowcomb tildebelowcomb macronbelowcomb lowlinecomb dieresis dotaccent grave acute hungarumlaut circumflex caron breve ring tilde macron cedilla ogonek tieaccentcapital tieaccentlowercase suppress";
+code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Aringacute Atilde AE AEacute B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Ddotbelow Dmacronbelow Eth E Eacute Ebreve Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edblgrave Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Ereversed Etilde F G Gacute Gbreve Gcaron Gcircumflex Gdotaccent Gmacron H H_tildecomb Hbar Hbrevebelow Hcircumflex Hdieresis Hdotbelow I IJ Iacute Ibreve Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J J_caroncomb.cap Jacute Jcircumflex K L L_tildecomb Lacute Lcaron Ldot Ldotbelow Ldotbelowmacron Lslash M Mdotbelow N Nacute Ncaron Ndotaccent Ndotbelow Ntilde Eng O Oacute Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oogonek Oslash Oslashacute Otilde OE P Thorn Q R Racute Rcaron Rdblgrave Rdotaccent Rdotbelow Rdotbelowmacron S Sacute Scaron Scedilla Scircumflex Sdotbelow T T_dieresiscomb T_tildecomb Tcaron Tcedilla Tdotbelow Tmacronbelow U U_breveinvertedbelowcomb Uacute Ubreve Ucaron Ucircumflex Udblgrave Udieresis Udieresisacute Udieresiscaron Udieresisgrave Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Zdotbelow S_S a aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexacute acircumflexdotbelow acircumflexgrave acircumflexhookabove acircumflextilde adblgrave adieresis adotbelow agrave ahookabove amacron aogonek aring aringacute atilde ae aeacute b c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dcroat ddotbelow dmacronbelow eth e eacute ebreve ecaron ecircumflex ecircumflexacute ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edblgrave edieresis edotaccent edotbelow egrave ehookabove emacron eogonek ereversed etilde eturned schwa f g gacute gbreve gcaron gcircumflex gdotaccent gmacron h h_tildecomb hbar hcircumflex hdieresis hdotbelow i idotless iacute ibreve icaron icircumflex idblgrave idieresis idieresisacute idotaccent idotbelow igrave ihookabove imacron iogonek itilde ij j jdotless jacute jcaron jcircumflex k l l_tildecomb lacute lcaron ldot ldotbelow ldotbelowmacron lslash m mdotbelow n nacute ncaron ndotaccent ndotbelow ntilde o oacute obreve ocaron ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odblgrave odieresis odotbelow ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron oogonek oslash oslashacute otilde p thorn q r racute rcaron rdblgrave rdotaccent rdotbelow rdotbelowmacron s sacute scaron scedilla scircumflex sdotbelow germandbls t t_tildecomb tcaron tcedilla tdieresis tdotbelow u uacute ubreve ucaron ucircumflex udblgrave udieresis udieresisacute udieresiscaron udieresisgrave udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron uogonek uring utilde v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ydotbelow ygrave yhookabove ytilde z zacute zcaron zdotaccent zdotbelow f_f f_f_i f_f_l f_k fi fl Eogonekacute Iogonekacute orogate Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigmafinal sigma tau upsilon phi chi psi omega thetaSymbol phiSymbol piSymbol rhoSymbol epsilonLunateSymbol zero one two three four five six seven eight nine zero.lf zero.tf one.lf one.tf two.lf two.tf three.lf three.tf four.lf four.tf five.lf five.tf six.lf six.tf seven.lf seven.tf eight.lf eight.tf nine.lf nine.tf fraction space nbspace leftwhitesquarebracket-math rightwhitesquarebracket-math period comma colon semicolon ellipsis exclam exclamdown question questiondown periodcentered bullet asterisk bracketleftwithquill bracketrightwithquill charactertie dblverticalbar invertedundertie numbersign referencemark slash backslash threequartersemdash undertie hyphen hyphen.dup hyphen.prop softhyphen endash endash.case emdash emdash.alt emdash.case hyphendouble hyphentwo nonbreakinghyphen underscore parenleft parenright braceleft braceright bracketleft bracketright angleLeft angleRight quotesinglbase quotedblbase quotedblleft quotedblright quoteleft quoteright guillemetleft guillemetright guilsinglleft guilsinglright at ampersand paragraph.alt published degree bar brokenbar dagger daggerdbl estimated blackLargeCircle blank blankSymbol peso yen Ohminverted asteriskmath commercialMinusSign divisionslash greaterThanOrSlantedEqualTo lessThanOrSlantedEqualTo minusplus plus minus multiply divide equal notequal greater less greaterequal lessequal plusminus logicalnot asciicircum Ohm summation radical percent sphericalangle staroperator upArrow upArrow.ss01 northEastArrow rightArrow rightArrow.ss01 southEastArrow downArrow downArrow.ss01 southWestArrow leftArrow leftArrow.ss01 northWestArrow largeCircle whiteBullet dieresis.case dotaccent.case grave.case hungarumlaut.case circumflex.case circumflex.cyr circumflex.cyr.case breve.case ring.case macron.alt macron.case macron.case.alt asciitilde.low dieresiscomb dieresiscomb.case dotaccentcomb dotaccentcomb.case gravecomb gravecomb.case acutecomb acutecomb.case acutecomb.ss01.case hungarumlautcomb hungarumlautcomb.case circumflexcomb circumflexcomb.case caroncomb caroncomb.case brevecomb brevecomb.case ringcomb ringcomb.case tildecomb tildecomb.case macroncomb macroncomb.case hookabovecomb hookabovecomb.case dblgravecomb dblgravecomb.case dblgravecomb.ss01 breveinvertedcomb breveinvertedcomb.case dotbelowcomb commaaccentcomb cedillacomb ogonekcomb brevebelowcomb breveinvertedbelowcomb tildebelowcomb macronbelowcomb lowlinecomb dieresis dotaccent grave acute hungarumlaut circumflex caron breve ring tilde macron cedilla ogonek tieaccentcapital tieaccentlowercase suppress";
 name = All;
 }
 );
@@ -222,7 +222,7 @@ tag = cpsp;
 {
 automatic = 1;
 code = "sub upArrow by upArrow.ss01;
-sub rightArrow by rightArrow.ss01.ss01;
+sub rightArrow by rightArrow.ss01;
 sub downArrow by downArrow.ss01;
 sub leftArrow by leftArrow.ss01;
 sub dblgravecomb by dblgravecomb.ss01;
@@ -230,7 +230,7 @@ sub dblgravecomb by dblgravecomb.ss01;
 labels = (
 {
 language = dflt;
-value = "";
+value = "Alternate arrows";
 }
 );
 tag = ss01;
@@ -453226,6 +453226,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(259,534,l),
+(303,438,l),
 (361,475,l),
 (308,566,l),
 (421,593,l),
@@ -453238,9 +453240,7 @@ nodes = (
 (119,598,l),
 (223,567,l),
 (131,479,l),
-(178,439,l),
-(259,534,l),
-(303,438,l)
+(178,439,l)
 );
 }
 );
@@ -456182,23 +456182,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(274,11,o),
-(301,38,o),
-(301,72,cs),
-(301,105,o),
-(274,133,o),
-(240,133,cs),
-(206,133,o),
-(179,105,o),
-(179,72,cs),
-(179,38,o),
-(206,11,o),
-(240,11,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (95,190,o),
 (122,217,o),
 (122,251,cs),
@@ -456211,6 +456194,23 @@ nodes = (
 (0,217,o),
 (28,190,o),
 (61,190,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(274,11,o),
+(301,38,o),
+(301,72,cs),
+(301,105,o),
+(274,133,o),
+(240,133,cs),
+(206,133,o),
+(179,105,o),
+(179,72,cs),
+(179,38,o),
+(206,11,o),
+(240,11,cs)
 );
 },
 {
@@ -456302,23 +456302,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(264,37,o),
-(283,56,o),
-(283,80,cs),
-(283,104,o),
-(264,123,o),
-(240,123,cs),
-(216,123,o),
-(197,104,o),
-(197,80,cs),
-(197,56,o),
-(216,37,o),
-(240,37,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (94,208,o),
 (113,227,o),
 (113,251,cs),
@@ -456331,6 +456314,23 @@ nodes = (
 (27,227,o),
 (46,208,o),
 (70,208,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(264,37,o),
+(283,56,o),
+(283,80,cs),
+(283,104,o),
+(264,123,o),
+(240,123,cs),
+(216,123,o),
+(197,104,o),
+(197,80,cs),
+(197,56,o),
+(216,37,o),
+(240,37,cs)
 );
 },
 {
@@ -456419,23 +456419,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(347,-33,o),
-(381,0,o),
-(381,42,cs),
-(381,83,o),
-(347,117,o),
-(306,117,cs),
-(265,117,o),
-(231,83,o),
-(231,42,cs),
-(231,0,o),
-(265,-33,o),
-(306,-33,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (139,175,o),
 (173,209,o),
 (173,250,cs),
@@ -456448,6 +456431,23 @@ nodes = (
 (23,209,o),
 (56,175,o),
 (98,175,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(347,-33,o),
+(381,0,o),
+(381,42,cs),
+(381,83,o),
+(347,117,o),
+(306,117,cs),
+(265,117,o),
+(231,83,o),
+(231,42,cs),
+(231,0,o),
+(265,-33,o),
+(306,-33,cs)
 );
 },
 {
@@ -456539,23 +456539,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(270,37,o),
-(289,56,o),
-(289,80,cs),
-(289,104,o),
-(270,123,o),
-(246,123,cs),
-(222,123,o),
-(203,104,o),
-(203,80,cs),
-(203,56,o),
-(222,37,o),
-(246,37,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (100,208,o),
 (119,227,o),
 (119,251,cs),
@@ -456568,6 +456551,23 @@ nodes = (
 (33,227,o),
 (52,208,o),
 (76,208,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(270,37,o),
+(289,56,o),
+(289,80,cs),
+(289,104,o),
+(270,123,o),
+(246,123,cs),
+(222,123,o),
+(203,104,o),
+(203,80,cs),
+(203,56,o),
+(222,37,o),
+(246,37,cs)
 );
 },
 {
@@ -456659,23 +456659,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(294,11,o),
-(321,38,o),
-(321,72,cs),
-(321,105,o),
-(294,133,o),
-(260,133,cs),
-(226,133,o),
-(199,105,o),
-(199,72,cs),
-(199,38,o),
-(226,11,o),
-(260,11,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (115,190,o),
 (142,217,o),
 (142,251,cs),
@@ -456688,6 +456671,23 @@ nodes = (
 (20,217,o),
 (48,190,o),
 (81,190,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(294,11,o),
+(321,38,o),
+(321,72,cs),
+(321,105,o),
+(294,133,o),
+(260,133,cs),
+(226,133,o),
+(199,105,o),
+(199,72,cs),
+(199,38,o),
+(226,11,o),
+(260,11,cs)
 );
 },
 {
@@ -456776,23 +456776,6 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(321,1,o),
-(344,24,o),
-(344,53,cs),
-(344,81,o),
-(321,105,o),
-(292,105,cs),
-(263,105,o),
-(240,81,o),
-(240,53,cs),
-(240,24,o),
-(263,1,o),
-(292,1,cs)
-);
-},
-{
-closed = 1;
-nodes = (
 (123,198,o),
 (147,221,o),
 (147,250,cs),
@@ -456805,6 +456788,23 @@ nodes = (
 (43,221,o),
 (66,198,o),
 (95,198,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(321,1,o),
+(344,24,o),
+(344,53,cs),
+(344,81,o),
+(321,105,o),
+(292,105,cs),
+(263,105,o),
+(240,81,o),
+(240,53,cs),
+(240,24,o),
+(263,1,o),
+(292,1,cs)
 );
 },
 {
@@ -464811,22 +464811,6 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(158,470,l),
-(177,576,l),
-(133,576,l),
-(144,641,o),
-(162,671,o),
-(195,678,c),
-(208,725,l),
-(141,707,o),
-(106,659,o),
-(90,568,cs),
-(73,470,l)
-);
-},
-{
-closed = 1;
-nodes = (
 (294,470,l),
 (312,576,l),
 (269,576,l),
@@ -464838,6 +464822,22 @@ nodes = (
 (241,659,o),
 (225,568,cs),
 (208,470,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(158,470,l),
+(177,576,l),
+(133,576,l),
+(144,641,o),
+(162,671,o),
+(195,678,c),
+(208,725,l),
+(141,707,o),
+(106,659,o),
+(90,568,cs),
+(73,470,l)
 );
 }
 );
@@ -504351,6 +504351,8 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(243,191,l),
+(296,75,l),
 (366,120,l),
 (302,229,l),
 (438,261,l),
@@ -504363,9 +504365,7 @@ nodes = (
 (75,267,l),
 (200,230,l),
 (90,125,l),
-(146,77,l),
-(243,191,l),
-(296,75,l)
+(146,77,l)
 );
 }
 );
@@ -505021,16 +505021,10 @@ type = TopGhost;
 layerId = m01;
 shapes = (
 {
-closed = 1;
-nodes = (
-(-197,-25,l),
-(255,709,l),
-(197,709,l),
-(-255,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 167;
 },
 {
 hints = (
@@ -505050,16 +505044,10 @@ type = TopGhost;
 layerId = "E3997A1A-EB03-4C30-8BDD-045069921382";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-168,-25,l),
-(255,715,l),
-(168,715,l),
-(-255,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 167;
 },
 {
 hints = (
@@ -505079,16 +505067,10 @@ type = TopGhost;
 layerId = "3ABD7EB1-81DF-4DAD-87B2-A88CB1D35D0F";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-142,-25,l),
-(208,710,l),
-(144,710,l),
-(-207,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 137;
 },
 {
 hints = (
@@ -505108,16 +505090,10 @@ type = TopGhost;
 layerId = "D405C4DC-DB47-4B25-AFD5-154A9D3F7B09";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-157,-25,l),
-(205,703,l),
-(158,703,l),
-(-204,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 137;
 },
 {
 hints = (
@@ -505137,16 +505113,10 @@ type = TopGhost;
 layerId = "AFB71292-F219-487D-8AB0-52C446071D96";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-215,-25,l),
-(367,715,l),
-(282,715,l),
-(-300,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 167;
 },
 {
 hints = (
@@ -505166,16 +505136,10 @@ type = TopGhost;
 layerId = "E98A2305-B8F6-48A7-9905-5B7D2DC03CB8";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-202,-25,l),
-(287,703,l),
-(240,703,l),
-(-249,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 137;
 },
 {
 hints = (
@@ -505195,16 +505159,10 @@ type = TopGhost;
 layerId = "8BBEC310-7048-41AB-9AFB-0EC58DC9CF0C";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-177,-25,l),
-(301,710,l),
-(237,710,l),
-(-242,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 137;
 },
 {
 hints = (
@@ -505224,16 +505182,10 @@ type = TopGhost;
 layerId = "502A9558-77D7-4B22-B752-93C5FADC8C7E";
 shapes = (
 {
-closed = 1;
-nodes = (
-(-252,-25,l),
-(355,709,l),
-(297,709,l),
-(-310,-25,l)
-);
+ref = fraction;
 }
 );
-width = 0;
+width = 167;
 }
 );
 note = fraction.alt;
@@ -520927,7 +520879,7 @@ metricRight = "=+105";
 unicode = 8594;
 },
 {
-glyphname = rightArrow.ss01.ss01;
+glyphname = rightArrow.ss01;
 lastChange = "2023-09-07 10:24:33 +0000";
 layers = (
 {
