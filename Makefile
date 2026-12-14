@@ -1,8 +1,8 @@
 .PHONY: all webfonts css check fontmake-test clean
 
 # The released font (fonts/RemusVariableVF.ttf) is exported from Glyphs 3, not built
-# with fontmake. The fontmake build below gives a different result (width axis 75-100,
-# no STAT axis values), so it only writes to build/ and never overwrites fonts/.
+# with fontmake. The fontmake build below has no STAT axis values, so it only writes to
+# build/ and never overwrites fonts/.
 #
 # Requires: pip install -r requirements.txt     (web fonts, QA, fontmake test build)
 #           npm install                         (demo site CSS)
