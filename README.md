@@ -64,7 +64,7 @@ make webfonts      # fonts/*.woff, fonts/*.woff2, copies into docs/assets/fonts
 make check         # Fontbakery report in build/
 ```
 
-The fontmake build (`make fontmake-test`, writes to `build/`) is for comparison only. It does not reproduce the released font: its width axis spans 75–100 instead of 50–100 and the STAT axis values are missing. Use the Glyphs export for releases.
+The fontmake build (`make fontmake-test`, writes to `build/`) is for comparison only. It has the same axes and named instances as the released font, but no STAT axis values. Use the Glyphs export for releases.
 
 **Demo site CSS** — requires [Sass](https://sass-lang.com):
 

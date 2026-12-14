@@ -247,6 +247,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Width;
+Location = 100;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 id = m01;
@@ -288,6 +305,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Width;
+Location = 100;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 id = "502A9558-77D7-4B22-B752-93C5FADC8C7E";
@@ -325,6 +359,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = Width;
+Location = 100;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Bold;
@@ -362,6 +413,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = Width;
+Location = 100;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 iconName = Bold;
@@ -400,6 +468,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Width;
+Location = 50;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Condensed;
@@ -442,6 +527,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 400;
+},
+{
+Axis = Width;
+Location = 50;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 iconName = Condensed;
@@ -480,6 +582,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = Width;
+Location = 50;
+},
+{
+Axis = Italic;
+Location = 0;
+}
+);
 }
 );
 iconName = Bold;
@@ -522,6 +641,23 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = a;
+},
+{
+name = "Axis Location";
+value = (
+{
+Axis = Weight;
+Location = 700;
+},
+{
+Axis = Width;
+Location = 50;
+},
+{
+Axis = Italic;
+Location = 1;
+}
+);
 }
 );
 iconName = Bold;
